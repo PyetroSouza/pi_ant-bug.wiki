@@ -49,7 +49,7 @@ Educadores
 <tbody>
     <tr>
       <td><a target="blank" href="https://github.com/fernandoleonid">Fernando Leonid</a>, 
-      <a target="blank" href="https:https://github.com/marcelnt">Marcel Teixeira</a>,
+      <a target="blank" href="https://github.com/marcelnt">Marcel Teixeira</a>,
       <a target="blank" href="http://github.com/yurikomuta">Yuri Komuta</a>
 </td>
 </table>
