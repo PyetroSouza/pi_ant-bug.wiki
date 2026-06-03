@@ -1,4 +1,4 @@
-# Termo de Abertura do Projeto
+
 ## Histórico de Versão
 <table>
   <thead>
