@@ -21,12 +21,20 @@
       1.0  
       </td>
     </tr>
+    <tr>
+      <td>04/06/2026</td>
+      <td><a target="blank" href="https://github.com/PyetroSouza">Pyetro Souza</a></td>
+      <td>Adicionar Restrições, Riscos</td>
+      <td>
+      1.1  
+      </td>
+    </tr>
 </table>
 
 ***
 # 1. Objetivo SMART
 
-Desenvolver uma plataforma web para divulgação de produtos veganos, oferecendo uma interface moderna e organizada para apresentar os produtos aos clientes e facilitar o gerenciamento do catálogo pelo administrador.
+Desenvolver uma plataforma web para divulgação de produtos veganos, contendo landing page, catálogo de produtos e área administrativa, organizada para gerenciar os produtos aos clientes e o gerenciamento do catálogo pelo administrador.
 
 Proposta do Projeto
 
@@ -67,6 +75,13 @@ As premissas são condições consideradas verdadeiras para o planejamento do pr
 * As ferramentas necessárias estarão disponíveis gratuitamente
 * Os usuários terão acesso à internet para utilização do sistema
 
+## 3.2 Restrições 
+* O projeto deverá utilizar Node.js no backend.
+* O banco de dados deverá ser MySQL.
+* O frontend deverá ser desenvolvido utilizando HTML, CSS e JavaScript.
+* O prazo final deverá seguir o cronograma definido pelos professores.
+* O desenvolvimento ocorrerá principalmente durante as aulas do SENAI.
+
 ***
 
 # 4. Entregáveis
@@ -104,7 +119,7 @@ Ao final do projeto, serão entregues:
 ***
 
 # 5. Marcos
-Os marcos representam os principais pontos de controle do projeto EcoAção, indicando etapas importantes concluídas ao longo do desenvolvimento.
+Os marcos representam os principais pontos de controle do projeto Planeta Verde, indicando etapas importantes concluídas ao longo do desenvolvimento.
 <table border="1" cellspacing="0" cellpadding="8">
   <tr>
     <th>Marco</th>
@@ -152,7 +167,17 @@ Os marcos foram definidos para garantir o acompanhamento do progresso do projeto
 * Falhas na integração com banco de dados
 * Problemas de desempenho
 
-## 6.3 Riscos gerais do projeto
+## 6.3 Riscos da Equipe
+* Ausência de integrantes em dias de desenvolvimento.
+* Dificuldade na divisão de tarefas.
+* Conflitos de versão no Github.
+
+## 6.4 Riscos Técnicos
+* Problemas na integração Frontend + Backend.
+* Erros na API REST.
+* Falhas na modelagem do banco de dados.
+
+## 6.5 Riscos gerais do projeto
 * Atraso na entrega
 * Falta de comunicação da equipe
 * Falta de testes adequados
