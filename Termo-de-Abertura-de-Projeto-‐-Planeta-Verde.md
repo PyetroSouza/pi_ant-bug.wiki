@@ -40,6 +40,8 @@ Proposta do Projeto
 
 A solução consistirá em uma landing page para exibição de produtos veganos, contendo informações como nome, descrição, imagem e preço. O sistema também contará com uma área administrativa, permitindo ao responsável cadastrar, editar e remover produtos do catálogo. A plataforma terá identidade visual própria, navegação intuitiva e foco na organização e apresentação dos produtos.
 
+## 
+
 ***
 # 2. Patrocinador
 
