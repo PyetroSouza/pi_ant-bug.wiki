@@ -29,6 +29,14 @@
       1.1  
       </td>
     </tr>
+    <tr>
+      <td>08/06/2026</td>
+      <td><a target="blank" href="https://github.com/EstRufi">Estela Rufino</a></td>
+      <td>Adicionando na tap: Fluxo de caixa, REQs, Equipe do Projetoe Gerente do Projeto </td>
+      <td>
+      1.2  
+      </td>
+    </tr>
 </table>
 
 ***
@@ -36,20 +44,20 @@
 
 Desenvolver uma plataforma web para divulgação de produtos veganos, contendo landing page, catálogo de produtos e área administrativa, organizada para gerenciar os produtos aos clientes e o gerenciamento do catálogo pelo administrador.
 
-Proposta do Projeto
+Justificava
 
 A solução consistirá em uma landing page para exibição de produtos veganos, contendo informações como nome, descrição, imagem e preço. O sistema também contará com uma área administrativa, permitindo ao responsável cadastrar, editar e remover produtos do catálogo. A plataforma terá identidade visual própria, navegação intuitiva e foco na organização e apresentação dos produtos.
 
 ## REQS(funcionais e não funcionais)
 
-A baixo será colocado um link onde poderá ver os requisitos do projeto <https://docs.google.com/spreadsheets/d/1IcrK0BHfqbbahshI87kCuaEwKbqFSw7H5ls30eYJ77A/edit?usp=sharing>
+A baixo será colocado um link onde poderá ver os requisitos do projeto:<https://docs.google.com/spreadsheets/d/1IcrK0BHfqbbahshI87kCuaEwKbqFSw7H5ls30eYJ77A/edit?usp=sharing>
 
 ***
 # 2. Equipe do Projeto
-* Israel Fujimoto
 * Estela Rufino
-* Pyetro Ferreira
+* Israel Fujimoto
 * João Pedro
+* Pyetro Ferreira
 
 ## 2.1 Gerente do Projeto
 * Israel Fujimoto
