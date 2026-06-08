@@ -40,10 +40,22 @@ Proposta do Projeto
 
 A solução consistirá em uma landing page para exibição de produtos veganos, contendo informações como nome, descrição, imagem e preço. O sistema também contará com uma área administrativa, permitindo ao responsável cadastrar, editar e remover produtos do catálogo. A plataforma terá identidade visual própria, navegação intuitiva e foco na organização e apresentação dos produtos.
 
-## 
+## REQS(funcionais e não funcionais)
+
+A baixo será colocado um link onde poderá ver os requisitos do projeto <https://docs.google.com/spreadsheets/d/1IcrK0BHfqbbahshI87kCuaEwKbqFSw7H5ls30eYJ77A/edit?usp=sharing>
 
 ***
-# 2. Patrocinador
+# 2. Equipe do Projeto
+* Israel Fujimoto
+* Estela Rufino
+* Pyetro Ferreira
+* João Pedro
+
+## 2.1 Gerente do Projeto
+* Israel Fujimoto
+
+***
+# 3. Patrocinador
 
 O projeto Planeta Verde tem como patrocinador os Professores Técnicos de Desenvolvimento de Sistemas do SENAI Professor Vicente Amato.
 
@@ -66,9 +78,9 @@ Educadores
 
 ***
 
-# 3. Premissas e Restrições
+# 4. Premissas e Restrições
   
-## 3.1 Premissas
+## 4.1 Premissas
 As premissas são condições consideradas verdadeiras para o planejamento do projeto:
 
 * A equipe possui conhecimento básico em JavaScript, Html, Css e banco de dados ( MySql )
@@ -77,7 +89,7 @@ As premissas são condições consideradas verdadeiras para o planejamento do pr
 * As ferramentas necessárias estarão disponíveis gratuitamente
 * Os usuários terão acesso à internet para utilização do sistema
 
-## 3.2 Restrições 
+## 4.2 Restrições 
 * O projeto deverá utilizar Node.js no backend.
 * O banco de dados deverá ser MySQL.
 * O frontend deverá ser desenvolvido utilizando HTML, CSS e JavaScript.
@@ -86,31 +98,33 @@ As premissas são condições consideradas verdadeiras para o planejamento do pr
 
 ***
 
-# 4. Entregáveis
+# 5. Entregáveis
 Os entregáveis representam todos os produtos que serão desenvolvidos ao longo do projeto.
  
-## 4.1 Entregas por etapa
+## 5.1 Entregas por etapa
 *  Etapa 1 – Planejamento
 * Termo de Abertura do Projeto (TAP)
 * Definição do escopo
 * Planejamento técnico
 
-##  4.2 Etapa 2 – Desenvolvimento
+##  5.2 Etapa 2 – Desenvolvimento
 * Estrutura do sistema em JavaScript
 * Protótipagem do Front-End, Landing Page e Área ADM ( Figma )
 * Implementação das funcionalidades principais
 * Integração com banco de dados
-## 4.3 Etapa 3 – Testes
+
+## 5.3 Etapa 3 – Testes
 * Testes de funcionamento
 * Landing Page Responsiva
 * Correção de erros (bugs)
 * Validação do sistema
-## 4.4 Etapa 4 – Finalização
+
+## 5.4 Etapa 4 – Finalização
 * Sistema funcional completo
 * Banco de dados implementado
 * Código organizado e documentado
 
- ## 4.5 Entrega final
+ ## 5.5 Entrega final
 Ao final do projeto, serão entregues:
 
 * Software Planeta Verde concluido e funcional
@@ -120,7 +134,7 @@ Ao final do projeto, serão entregues:
 
 ***
 
-# 5. Marcos
+# 6. Marcos
 Os marcos representam os principais pontos de controle do projeto Planeta Verde, indicando etapas importantes concluídas ao longo do desenvolvimento.
 <table border="1" cellspacing="0" cellpadding="8">
   <tr>
@@ -152,37 +166,78 @@ Os marcos representam os principais pontos de controle do projeto Planeta Verde,
   
 </table>
 
-## 5.1 Descrição Geral
+## 6.1 Descrição Geral
 
 Os marcos foram definidos para garantir o acompanhamento do progresso do projeto, permitindo identificar atrasos ou problemas ao longo do desenvolvimento. Cada marco representa uma entrega importante e contribui para a construção do produto final.
 
 ***
 
-# 6. Riscos do Projeto
+# 7. Riscos do Projeto
 
-## 6.1 Riscos relacionados ao Banco de Dados
+## 7.1 Riscos relacionados ao Banco de Dados
 * Falha na persistência de informações
 * Perda de dados por erro no sistema
 
-## 6.2 Riscos relacionados ao Node.js
+## 7.2 Riscos relacionados ao Node.js
 * Código desorganizado ou difícil manutenção
 * Falhas na integração com banco de dados
 * Problemas de desempenho
 
-## 6.3 Riscos da Equipe
+## 7.3 Riscos da Equipe
 * Ausência de integrantes em dias de desenvolvimento.
 * Dificuldade na divisão de tarefas.
 * Conflitos de versão no Github.
 
-## 6.4 Riscos Técnicos
+## 7.4 Riscos Técnicos
 * Problemas na integração Frontend + Backend.
 * Erros na API REST.
 * Falhas na modelagem do banco de dados.
 
-## 6.5 Riscos gerais do projeto
+## 7.5 Riscos gerais do projeto
 * Atraso na entrega
 * Falta de comunicação da equipe
 * Falta de testes adequados
 * Dificuldade técnica na implementação
 
 ***
+
+# 8. Caixa do projeto
+*Valor dos programadores*
+<table border="1" cellspacing="0" cellpadding="8">
+  <tr>
+    <th>Programador</th>
+    <th>Função</th>
+    <th>Valor por Hora</th>
+  </tr>
+  <tr>
+    <td>Israel Fujimoto</td>
+    <td>Gestor de Projetos</td>
+    <td>R$ 40,00</td>
+  </tr>
+  <tr>
+    <td>Estela Rufino</td>
+    <td>Full Stack</td>
+    <td>R$ 30,00</td>
+  </tr>
+  <tr>
+    <td>Pyetro Ferreira</td>
+    <td>Back-End</td>
+    <td>R$ 35,00</td>
+  </tr>
+  <tr>
+    <td>João Pedro</td>
+    <td>Banco de Dados</td>
+    <td>R$ 35,00</td>
+  </tr>
+  <tr>
+</table>
+
+*Tempo estimado para projeto em dias úteis:*52 horas
+*Custo do projeto:*
+* 52 horas X R$40,00 hora do gestor de projeto: R$ 2080,00
+* 52 horas X R$30,00 hora do Full Stack: R$ 1560,00
+* 52 horas X R$35,00 hora do Back-End: R$ 1820,00
+* 52 horas X R$35,00 hora do Banco de Dados: R$ 1820,00
+*valor total:* R$ 7.280
+
+
