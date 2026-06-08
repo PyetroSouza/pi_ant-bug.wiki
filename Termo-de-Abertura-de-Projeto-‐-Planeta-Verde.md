@@ -54,35 +54,21 @@ A baixo será colocado um link onde poderá ver os requisitos do projeto:<https:
 
 ***
 # 2. Equipe do Projeto
-* Estela Rufino
-* Israel Fujimoto
-* João Pedro
-* Pyetro Ferreira
+* Estela Rufino (Full-Stack Junior)
+* Israel Fujimoto (Gestor de Projetos Junior)
+* João Pedro (DBA Junior)
+* Pyetro Ferreira (Back-End Junior)
+* Fernando Leonid (Staff Software Engineer Frontend)
+* Marcel Teixeira (Staff Software Engineer Backend)
+* Yuri Komuta da Silva (Gerente do Projeto Sênior)
 
 ## 2.1 Gerente do Projeto
-* Israel Fujimoto
+* Yuri Komuta da Silva
 
 ***
 # 3. Patrocinador
 
-O projeto Planeta Verde tem como patrocinador os Professores Técnicos de Desenvolvimento de Sistemas do SENAI Professor Vicente Amato.
-
-<table>
-<thead>
-<tr>
-<th>
-Educadores
-</th>
-</tr>
-</thead>
-
-<tbody>
-    <tr>
-      <td><a target="blank" href="https://github.com/fernandoleonid">Fernando Leonid</a>, 
-      <a target="blank" href="https://github.com/marcelnt">Marcel Teixeira</a>,
-      <a target="blank" href="http://github.com/yurikomuta">Yuri Komuta</a>
-</td>
-</table>
+O projeto Planeta Verde tem como patrocinador a instituiçao SENAI Professor Vicente Amato.
 
 ***
 
@@ -139,6 +125,7 @@ Ao final do projeto, serão entregues:
 * Banco de dados integrado e operante
 * Relatório técnico final
 * TAP completo
+* Pitch
 
 ***
 
@@ -185,27 +172,33 @@ Os marcos foram definidos para garantir o acompanhamento do progresso do projeto
 ## 7.1 Riscos relacionados ao Banco de Dados
 * Falha na persistência de informações
 * Perda de dados por erro no sistema
+Solução: Fazer o backup em outro dispositivo e encaminhar para outro membro da equipe.
 
 ## 7.2 Riscos relacionados ao Node.js
 * Código desorganizado ou difícil manutenção
 * Falhas na integração com banco de dados
 * Problemas de desempenho
+Solução: Utilizar o editor de código, Vscode, para reorganizar o código. Pedir para um outro particapante do grupo ver o código, caso não acha o erro, solicitar para Staff Software Engineer Backend (Marcel Teixeira) ajudar. 
+
 
 ## 7.3 Riscos da Equipe
 * Ausência de integrantes em dias de desenvolvimento.
 * Dificuldade na divisão de tarefas.
 * Conflitos de versão no Github.
+Solução: Assumir o compromisso do integrante ausente, se houver dificuldades, chamar o gerente do projeto (Yuri Komuta).
 
 ## 7.4 Riscos Técnicos
 * Problemas na integração Frontend + Backend.
 * Erros na API REST.
 * Falhas na modelagem do banco de dados.
+Solução: Solicitar para Staff Software Engineer Backend (Marcel Teixeira) e o Staff Software Engineer Frontend (Fernando Leonid) ajudar.
 
 ## 7.5 Riscos gerais do projeto
 * Atraso na entrega
 * Falta de comunicação da equipe
 * Falta de testes adequados
 * Dificuldade técnica na implementação
+Solução: Conversar com os Staffs e gerente de projeto para solucionar.
 
 ***
 
@@ -246,6 +239,8 @@ Os marcos foram definidos para garantir o acompanhamento do progresso do projeto
 * 52 horas X R$30,00 hora do Full Stack: R$ 1560,00
 * 52 horas X R$35,00 hora do Back-End: R$ 1820,00
 * 52 horas X R$35,00 hora do Banco de Dados: R$ 1820,00
-*valor total:* R$ 7.280
+Hospedagem API: R$36,36
+Hospedagem da landing page: R$20,00
+*valor total:* R$ 7.336,36
 
 
