@@ -50,7 +50,8 @@ A solução consistirá em uma landing page para exibição de produtos veganos,
 
 ## REQS(funcionais e não funcionais)
 
-A baixo será colocado um link onde poderá ver os requisitos do projeto:<https://docs.google.com/spreadsheets/d/1IcrK0BHfqbbahshI87kCuaEwKbqFSw7H5ls30eYJ77A/edit?usp=sharing>
+A baixo será colocado um link onde poderá ver os requisitos do projeto:
+<https://docs.google.com/spreadsheets/d/1IcrK0BHfqbbahshI87kCuaEwKbqFSw7H5ls30eYJ77A/edit?usp=sharing>
 
 ***
 # 2. Equipe do Projeto
